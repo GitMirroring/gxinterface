@@ -1,0 +1,304 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-08-30 11:12+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../data/interface.glade.h:1
+msgid "<b>frame1</b>"
+msgstr ""
+
+#: ../data/interface.glade.h:2 ../data/dx7.glade.h:10
+msgid "Aid_e"
+msgstr ""
+
+#: ../data/interface.glade.h:3
+msgid "E_dition"
+msgstr ""
+
+#: ../data/interface.glade.h:4
+msgid "M_odules"
+msgstr "M_odiles"
+
+#: ../data/interface.glade.h:5 ../data/dx7.glade.h:40
+msgid "_Affichage"
+msgstr ""
+
+#: ../data/interface.glade.h:6 ../data/dx7.glade.h:41
+msgid "_Fichier"
+msgstr ""
+
+#: ../data/interface.glade.h:7
+msgid "gesyx7"
+msgstr ""
+
+#: ../src/main.cc:25
+msgid "interface mode : "
+msgstr ""
+
+#: ../src/gemod.cc:146
+msgid "Activer"
+msgstr ""
+
+#: ../src/gemod.cc:147
+msgid "desactiver"
+msgstr ""
+
+#: ../src/ginterface.cc:44
+msgid ""
+"gmodule support not found. gmodule support is required for application to "
+"work"
+msgstr ""
+
+#. try open fil
+#: ../src/ginterface.cc:67 ../src/ginterface.cc:82
+msgid "Le fichier "
+msgstr ""
+
+#: ../src/ginterface.cc:67 ../src/ginterface.cc:82
+msgid " n'existe pas"
+msgstr ""
+
+#: ../src/ginterface.cc:68 ../src/ginterface.cc:84
+msgid "Chargement du fichier par defaut : "
+msgstr ""
+
+#: ../src/ginterface.cc:70
+msgid "Chargement du fichier d'interface : "
+msgstr ""
+
+#: ../src/ginterface.cc:78
+msgid "Aucun fichier specifié."
+msgstr ""
+
+#: ../src/ginterface.cc:79
+msgid "Chargement du fichier : "
+msgstr ""
+
+#: ../data/dx7.glade.h:1
+msgid "\n"
+msgstr ""
+
+#: ../data/dx7.glade.h:3
+msgid " op1 "
+msgstr ""
+
+#: ../data/dx7.glade.h:4
+msgid "1.000  "
+msgstr ""
+
+#: ../data/dx7.glade.h:5
+msgid "1.001"
+msgstr ""
+
+#: ../data/dx7.glade.h:6
+msgid "<b>Instruments</b>"
+msgstr ""
+
+#: ../data/dx7.glade.h:7
+msgid "<b>operator 1</b>"
+msgstr "<b>operateur 1</b>"
+
+#: ../data/dx7.glade.h:8
+msgid "AMD"
+msgstr ""
+
+#: ../data/dx7.glade.h:9
+msgid "AMS"
+msgstr ""
+
+#: ../data/dx7.glade.h:11
+msgid "Coarse"
+msgstr ""
+
+#: ../data/dx7.glade.h:12
+msgid "Compare"
+msgstr ""
+
+#: ../data/dx7.glade.h:13
+msgid "DELAY"
+msgstr ""
+
+#: ../data/dx7.glade.h:14
+msgid "Detune"
+msgstr ""
+
+#: ../data/dx7.glade.h:15
+msgid "Fine"
+msgstr ""
+
+#: ../data/dx7.glade.h:16
+msgid "Frequence"
+msgstr ""
+
+#: ../data/dx7.glade.h:17
+msgid "Grand Piano"
+msgstr ""
+
+#: ../data/dx7.glade.h:18
+msgid "KRS"
+msgstr ""
+
+#: ../data/dx7.glade.h:19
+msgid "KVS"
+msgstr ""
+
+#: ../data/dx7.glade.h:20
+msgid "L1"
+msgstr ""
+
+#: ../data/dx7.glade.h:21
+msgid "L2"
+msgstr ""
+
+#: ../data/dx7.glade.h:22
+msgid "L3"
+msgstr ""
+
+#: ../data/dx7.glade.h:23
+msgid "L4"
+msgstr ""
+
+#: ../data/dx7.glade.h:24
+msgid "LFO"
+msgstr ""
+
+#: ../data/dx7.glade.h:25
+msgid "MODULATION"
+msgstr ""
+
+#: ../data/dx7.glade.h:26
+msgid "MUTE"
+msgstr ""
+
+#: ../data/dx7.glade.h:27
+msgid "Mode"
+msgstr ""
+
+#: ../data/dx7.glade.h:28
+msgid "Moog"
+msgstr ""
+
+#: ../data/dx7.glade.h:29
+msgid "Output"
+msgstr ""
+
+#: ../data/dx7.glade.h:30
+msgid "PITCH ENVELOPPE"
+msgstr ""
+
+#: ../data/dx7.glade.h:31
+msgid "PMD"
+msgstr ""
+
+#: ../data/dx7.glade.h:32
+msgid "PMS"
+msgstr ""
+
+#: ../data/dx7.glade.h:33
+msgid "R1"
+msgstr ""
+
+#: ../data/dx7.glade.h:34
+msgid "R2"
+msgstr ""
+
+#: ../data/dx7.glade.h:35
+msgid "R3"
+msgstr ""
+
+#: ../data/dx7.glade.h:36
+msgid "R4"
+msgstr ""
+
+#: ../data/dx7.glade.h:37
+msgid "Ramdomize"
+msgstr ""
+
+#: ../data/dx7.glade.h:38
+msgid "SPEED"
+msgstr ""
+
+#: ../data/dx7.glade.h:39
+msgid "SYNC"
+msgstr ""
+
+#: ../data/dx7.glade.h:42
+msgid "algorithme"
+msgstr ""
+
+#: ../data/dx7.glade.h:43
+msgid "break point"
+msgstr ""
+
+#: ../data/dx7.glade.h:44
+msgid "edit 1"
+msgstr ""
+
+#: ../data/dx7.glade.h:45
+msgid "edit 3"
+msgstr ""
+
+#: ../data/dx7.glade.h:46
+msgid "feedback"
+msgstr ""
+
+#: ../data/dx7.glade.h:47
+msgid "left"
+msgstr ""
+
+#: ../data/dx7.glade.h:48
+msgid "op2"
+msgstr ""
+
+#: ../data/dx7.glade.h:49
+msgid "op3"
+msgstr ""
+
+#: ../data/dx7.glade.h:50
+msgid "op4"
+msgstr ""
+
+#: ../data/dx7.glade.h:51
+msgid "op5"
+msgstr ""
+
+#: ../data/dx7.glade.h:52
+msgid "op6"
+msgstr ""
+
+#: ../data/dx7.glade.h:53
+msgid "operateur 1"
+msgstr ""
+
+#: ../data/dx7.glade.h:54
+msgid "oscil./sync."
+msgstr ""
+
+#: ../data/dx7.glade.h:55
+msgid "panique"
+msgstr ""
+
+#: ../data/dx7.glade.h:56
+msgid "right"
+msgstr ""
+
+#: ../data/dx7.glade.h:57
+msgid "É_dition"
+msgstr ""
+
+#: ../data/dx7.glade.h:58
+msgid "édit 2"
+msgstr ""
